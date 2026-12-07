@@ -1,4 +1,4 @@
-FROM debian:bookworm
+FROM docker.io/library/debian:bookworm
 
 # Install and set up locales for C, install C development tools and other useful packages
 ENV LANG=en_US.UTF-8

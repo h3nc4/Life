@@ -10,7 +10,7 @@ jobs:
   release:
     runs-on: ubuntu-latest
     container:
-      image: debian:bookworm-slim
+      image: docker.io/library/debian:bookworm-slim
     steps:
       - uses: actions/checkout@v4
       - name: Install dependencies
